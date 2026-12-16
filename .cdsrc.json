@@ -1,0 +1,13 @@
+{
+  "requires": {
+    "auth": {
+      "[development]": {
+        "kind": "mocked",
+        "users": {
+          "admin":   { "password": "admin",   "roles": ["Admin"] },
+          "teacher": { "password": "teacher", "roles": ["Teacher"] }
+        }
+      }
+    }
+  }
+}

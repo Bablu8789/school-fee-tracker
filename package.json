@@ -1,0 +1,17 @@
+{
+  "name": "school-fee-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@sap/cds": "^10"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.2",
+    "@cap-js/sqlite": "^3"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "private": true
+}
